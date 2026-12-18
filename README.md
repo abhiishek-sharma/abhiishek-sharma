@@ -49,6 +49,6 @@ A local Python CLI that catches automation jobs that report success but produce 
 
 I’ve contributed fixes to GoFiber, oapi-codegen, LEANN, and other projects. [See my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aabhiishek-sharma+is%3Amerged).
 
-<img src="https://abhiishek-sharma.github.io/abhiishek-sharma/contribution-snake.svg" width="680" alt="Animated blue snake tracing my GitHub contribution calendar" />
+<a href="https://abhiishek-sharma.github.io/abhiishek-sharma/contribution-snake.svg?view=days" title="Open the snake to see daily contribution counts"><img src="https://abhiishek-sharma.github.io/abhiishek-sharma/contribution-snake.svg" width="680" alt="Open my animated blue contribution calendar with daily counts" /></a>
 
 B.Tech. in Computer Science and Engineering, Galgotias University · National runner-up, Smart India Hackathon 2023
