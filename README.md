@@ -1,9 +1,9 @@
 <!-- Optional banner: add assets/readme_header.png when it is available, then link it above the heading. -->
 # Abhishek Sharma
 
-**AI & Software Engineer | LLM Engineering & Backend Development**
+**AI & Software Engineer | LLM Engineering**
 
-I build practical AI systems, backend applications, and developer tools. I focus on LLM evaluation infrastructure, agentic workloads, and post-training tooling. I also contribute fixes to open-source projects.
+I build AI systems, web applications, and developer tools. I focus on LLM evaluation infrastructure, agentic workloads, and post-training tooling. I also contribute fixes to open-source projects.
 
 [Portfolio](https://portfolio-abhishek-three.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhisheksharma04/) · [Email](mailto:abhisheksharmaa1404@gmail.com)
 
@@ -19,11 +19,11 @@ I build practical AI systems, backend applications, and developer tools. I focus
 
 ### Frameworks and development
 
-![FastAPI](https://img.shields.io/badge/FastAPI-1f2937?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-1f2937?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-1f2937?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-1f2937?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1f2937?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1f2937?style=flat-square&logo=supabase&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1f2937?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-1f2937?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-1f2937?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-1f2937?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1f2937?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1f2937?style=flat-square&logo=supabase&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1f2937?style=flat-square&logo=tailwindcss&logoColor=white) ![Payload CMS](https://img.shields.io/badge/Payload%20CMS-1f2937?style=flat-square&logo=payloadcms&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-1f2937?style=flat-square&logo=razorpay&logoColor=white)
 
 ### Infrastructure and tools
 
-![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white) ![AWS ECR](https://img.shields.io/badge/AWS%20ECR-1f2937?style=flat-square) ![Git](https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f2937?style=flat-square&logo=githubactions&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1f2937?style=flat-square&logo=gnubash&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-1f2937?style=flat-square&logo=pytest&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white) ![AWS ECR](https://img.shields.io/badge/AWS%20ECR-1f2937?style=flat-square) ![Git](https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-1f2937?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f2937?style=flat-square&logo=githubactions&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1f2937?style=flat-square&logo=gnubash&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-1f2937?style=flat-square&logo=pytest&logoColor=white)
 
 ## Featured projects
 
@@ -35,9 +35,11 @@ Turns natural-language questions into SQL using schema context and local Ollama 
 
 ### [Aspiron Systems](https://aspironsystems.com/)
 
-Independently built and maintain the production website for an SAP training and consulting business serving approximately 3,200 monthly visitors. Implemented the CMS-driven course catalog, enquiry APIs, and Razorpay payment flows. Handle deployments, maintenance, and bug fixes.
+Independently built and maintain the production website for an SAP training and consulting business serving approximately 3,200 monthly visitors. Built the CMS-driven course catalog, enquiry forms, and Razorpay checkout. Handle deployments, maintenance, and bug fixes.
 
-**Stack** · Next.js, React, Node.js, Payload CMS, MongoDB, Supabase Storage
+**Stack** · Next.js, React, Node.js, Tailwind CSS, Payload CMS, MongoDB Atlas, Supabase Storage, Razorpay, Vercel
+
+**Testing and CI** · Vitest, Playwright, GitHub Actions
 
 ### [Automation Doctor](https://github.com/abhiishek-sharma/automation-auditor)
 
