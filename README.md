@@ -1,59 +1,54 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Abhishek Sharma: software engineer, applied AI: research partnership, evaluation harnesses, agentic jobs, post-training data, production Next.js">
-</p>
+<!-- Optional banner: add assets/readme_header.png when it is available, then link it above the heading. -->
+# Abhishek Sharma
 
-Software engineer in applied AI, based in Noida and working in Gurugram, India. I work directly with an external research engineer on frontier-model post-training: finding where models fail, building the **evaluation harnesses and agentic job infrastructure** to measure it, and producing verified data for targeted post-training. 
+**AI & Software Engineer | LLM Engineering & Backend Development**
 
-Currently targeting **Forward Deployed Engineer** and **Generative AI** roles.
+I build practical AI systems, backend applications, and developer tools. I focus on LLM evaluation infrastructure, agentic workloads, and post-training tooling. I also contribute fixes to open-source projects.
 
-I like work where the hard part is judgment: deciding what a correct answer looks like, writing tests that prove it, and making sure the whole thing runs the same way in CI as it does locally.
+[Portfolio](https://portfolio-abhishek-three.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhisheksharma04/) · [Email](mailto:abhisheksharmaa1404@gmail.com)
 
----
+## Technologies
 
-### What I work on
+### Languages
 
-<p align="center"><img src="./assets/pipeline.svg" width="100%" alt="Pipeline: a real repo change becomes a task with tests, a model attempts it, and the harness scores it"></p>
+![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white) ![Go](https://img.shields.io/badge/Go-1f2937?style=flat-square&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-1f2937?style=flat-square&logo=rust&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1f2937?style=flat-square)
 
-- **Working with research teams.** I partner directly with an external research engineer to turn research goals into evaluation workflows, failure examples and model trajectories for targeted post-training.
-- **Evaluation harnesses.** I built and delivered a code-migration evaluation harness, informed by a research review, with task execution and model-trajectory generation. I also developed tooling for two evaluation harnesses, including ARC-AGI-3 benchmark evaluation and LLM-as-judge grading (OpenAI API).
-- **Agentic job infrastructure.** I run 24-hour-plus agentic jobs in Docker sandboxes with memory limits, image management on AWS ECR, and Python/Bash watchers.
-- **Post-training data.** I run supervised fine-tuning workflows and contributed to in-house RLHF tooling: adversarial prompts, preference-pair ranking for reward-model training, and verified reference solutions.
-- **AI coding tasks.** I turn real repository changes into SWE-bench / SWE-Smith-style tasks: a clear problem statement, a reference fix, and tests that fail before the fix and pass after it.
+### AI and LLM engineering
 
-### Open source
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-1f2937?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-1f2937?style=flat-square&logo=ollama&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-1f2937?style=flat-square) ![Vector Databases](https://img.shields.io/badge/Vector%20Databases-1f2937?style=flat-square) ![RLHF](https://img.shields.io/badge/RLHF-1f2937?style=flat-square) ![SFT](https://img.shields.io/badge/SFT-1f2937?style=flat-square) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-1f2937?style=flat-square) ![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-1f2937?style=flat-square) ![Preference Ranking](https://img.shields.io/badge/Preference%20Ranking-1f2937?style=flat-square)
 
-- **[WooCommerce](https://github.com/woocommerce/woocommerce)**: pull requests and issue reports. [See my PRs →](https://github.com/woocommerce/woocommerce/pulls?q=author%3Aabhiishek-sharma)
+### Frameworks and development
 
-### A day at the desk
+![FastAPI](https://img.shields.io/badge/FastAPI-1f2937?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-1f2937?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-1f2937?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-1f2937?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1f2937?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1f2937?style=flat-square&logo=supabase&logoColor=white)
 
-<p align="center"><img src="./assets/chibi.svg" width="100%" alt="Chibi Abhishek debugging with chai and a rubber duck: the test fails, then it passes and he celebrates"></p>
+### Infrastructure and tools
 
-### Things I've built
+![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white) ![AWS ECR](https://img.shields.io/badge/AWS%20ECR-1f2937?style=flat-square) ![Git](https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f2937?style=flat-square&logo=githubactions&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1f2937?style=flat-square&logo=gnubash&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-1f2937?style=flat-square&logo=pytest&logoColor=white)
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[QueryForge](https://github.com/abhiishek-sharma/QueryForge)** | Upload a CSV or SQLite file, ask a question in plain English, get SQL and results. Local model only — no API key. 16/16 eval cases correct on `qwen2.5-coder:7b` (filter, aggregation, join, ambiguous, unanswerable). Five-layer read-only SQLite enforcement, each layer covered by its own test. | Python, FastAPI, React, Ollama, sqlparse |
-| **[Automation Auditor](https://github.com/abhiishek-sharma/automation-auditor)** | CLI that detects automation jobs that exit 0 but produce the wrong outcome — wrong file, duplicate inserts, partial batch, stale output, swallowed exception. 10/10 synthetic scenarios correct, 0 false alerts. Verdict is always deterministic; LLM adds an optional plain-English explanation. | Python, Ollama (optional) |
-| **[AssistIQ](https://assistiq-aicte.vercel.app)** | AICTE approval portal with Chanakya, a guided chatbot over the AICTE Approval Process Handbook, plus a document checklist, fee statement generator and application tracker. National runner-up, Smart India Hackathon 2023. [Code →](https://github.com/abhiishek-sharma/SIH2023) | React, Vite, Firebase, Botpress |
-| **[Daybook](https://github.com/abhiishek-sharma/daybook)** | Self-hosted daily dashboard for habits, money, reading, tasks, notes and trips. Runs entirely on your machine on SQLite; demo mode by default, optional login. | React, TypeScript, Express, SQLite |
-| **[Aspiron Systems](https://aspironsystems.com)** | Production website for an SAP training and consulting company (~3,200 monthly visitors). Built end to end, shipping ongoing features and fixes. | Next.js, React, TypeScript, Tailwind CSS |
+## Featured projects
 
-### Tools I use
+### [QueryForge](https://github.com/abhiishek-sharma/QueryForge)
 
-<p align="center"><img src="./assets/stack.svg" width="100%" alt="Tools: Python, TypeScript, JavaScript, SQL, pytest, Docker, GitHub Actions, Next.js, React, FastAPI, Tailwind CSS, Ollama, SWE-bench, SWE-Smith, ARC-AGI"></p>
+Turns natural-language questions into SQL using schema context and local Ollama models. Extracts schemas from CSV, Excel, and SQLite, validates queries, rejects unsafe operations, and catches invalid table or column references. Includes a 16-question evaluation suite.
 
-### Elsewhere
+**Stack** · Python, FastAPI, Ollama, SQLCoder, sqlparse, React
 
-- Runner-up, **Smart India Hackathon 2023** (national level)
-- B.Tech. in Computer Science, Galgotias University
+### [Aspiron Systems](https://aspironsystems.com/)
 
-### Contribution snake
+Independently built and maintain the production website for an SAP training and consulting business serving approximately 3,200 monthly visitors. Implemented the CMS-driven course catalog, enquiry APIs, and Razorpay payment flows. Handle deployments, maintenance, and bug fixes.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhiishek-sharma/abhiishek-sharma/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/abhiishek-sharma/abhiishek-sharma/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
-</picture>
+**Stack** · Next.js, React, Node.js, Payload CMS, MongoDB, Supabase Storage
 
-<p align="center"><img src="./assets/footer.svg" width="100%" alt="Open to work: targeting full-time Forward Deployed Engineer and Generative AI roles"></p>
+### [Automation Doctor](https://github.com/abhiishek-sharma/automation-auditor)
 
-<p align="center"><a href="https://www.linkedin.com/in/abhisheksharma04/">LinkedIn</a> · Abhisheksharmaa1404@gmail.com</p>
+A local Python CLI that catches automation jobs that report success but produce the wrong output. It checks files, SQLite records, HTTP responses, and logs with deterministic rules. Ollama can explain the findings.
+
+**Stack** · Python, SQLite, Ollama (optional)
+
+## Open source
+
+I’ve contributed fixes to GoFiber, oapi-codegen, LEANN, and other projects. [See my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aabhiishek-sharma+is%3Amerged).
+
+<a href="https://abhiishek-sharma.github.io/abhiishek-sharma/"><img src="https://abhiishek-sharma.github.io/abhiishek-sharma/contributions.svg" width="680" alt="Contribution skyline. Click to rotate the graph." /></a>
+
+B.Tech. in Computer Science and Engineering, Galgotias University · National runner-up, Smart India Hackathon 2023

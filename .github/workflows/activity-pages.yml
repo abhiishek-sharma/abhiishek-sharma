@@ -1,0 +1,57 @@
+name: Publish contribution graph
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'scripts/public-contributions.py'
+      - 'scripts/build-activity.mjs'
+      - '.github/workflows/activity-pages.yml'
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh the public contribution calendar
+        env:
+          CALENDAR: https://github.com/users/abhiishek-sharma/contributions
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --max-time 25 \
+            -H 'Accept-Language: en-US' "$CALENDAR" -o "$RUNNER_TEMP/calendar.html"
+          python3 scripts/public-contributions.py "$RUNNER_TEMP/calendar.html" > "$RUNNER_TEMP/calendar.json"
+          node scripts/build-activity.mjs "$RUNNER_TEMP/calendar.json" "$RUNNER_TEMP/activity-site"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/activity-site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
