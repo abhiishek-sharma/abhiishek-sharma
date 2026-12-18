@@ -3,9 +3,31 @@
 
 **AI & Software Engineer | LLM Engineering**
 
-I build AI systems, web applications, and developer tools. I focus on LLM evaluation infrastructure, agentic workloads, and post-training tooling. I also contribute fixes to open-source projects.
+I build LLM-powered tools and production web applications. My recent work includes QueryForge, a text-to-SQL tool with local inference and result-based evaluation, and Aspiron Systems, a website I independently built and maintain.
 
 [Portfolio](https://portfolio-abhishek-three.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhisheksharma04/) · [Email](mailto:abhisheksharmaa1404@gmail.com)
+
+## Featured projects
+
+### [QueryForge](https://github.com/abhiishek-sharma/QueryForge)
+
+Turns natural-language questions about CSV, Excel, and SQLite files into SQL using a local model through Ollama. Validates generated SQL and runs it on a read-only SQLite connection.
+
+The [16-question evaluation suite and results](https://github.com/abhiishek-sharma/QueryForge/tree/main/eval) check returned rows against reference queries on a synthetic dataset. In one unanswerable case, the model reports that the schema lacks customer email addresses, so the application runs no query.
+
+**Stack** · Python, FastAPI, Ollama, Qwen2.5-Coder, SQLite, React
+
+### [Aspiron Systems](https://aspironsystems.com/)
+
+Independently built and maintain the production website for an SAP training and consulting business. Built the CMS-driven course catalog, enquiry forms, and Razorpay checkout. Handle deployments, maintenance, and bug fixes.
+
+**Stack** · Next.js, React, Node.js, Payload CMS, MongoDB, Supabase Storage
+
+### [Automation Doctor](https://github.com/abhiishek-sharma/automation-auditor)
+
+A local Python CLI that catches automation jobs that report success but produce the wrong output. It checks files, SQLite records, HTTP responses, and logs with deterministic rules. Ollama can explain the findings.
+
+**Stack** · Python, SQLite, Ollama (optional)
 
 ## Technologies
 
@@ -15,7 +37,7 @@ I build AI systems, web applications, and developer tools. I focus on LLM evalua
 
 ### AI and LLM engineering
 
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-1f2937?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-1f2937?style=flat-square&logo=ollama&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-1f2937?style=flat-square) ![Vector Databases](https://img.shields.io/badge/Vector%20Databases-1f2937?style=flat-square) ![RLHF](https://img.shields.io/badge/RLHF-1f2937?style=flat-square) ![SFT](https://img.shields.io/badge/SFT-1f2937?style=flat-square) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-1f2937?style=flat-square) ![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-1f2937?style=flat-square) ![Preference Ranking](https://img.shields.io/badge/Preference%20Ranking-1f2937?style=flat-square)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-1f2937?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-1f2937?style=flat-square&logo=ollama&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-1f2937?style=flat-square) ![Vector Databases](https://img.shields.io/badge/Vector%20Databases-1f2937?style=flat-square) ![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-1f2937?style=flat-square)
 
 ### Frameworks and development
 
@@ -24,26 +46,6 @@ I build AI systems, web applications, and developer tools. I focus on LLM evalua
 ### Infrastructure and tools
 
 ![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white) ![AWS ECR](https://img.shields.io/badge/AWS%20ECR-1f2937?style=flat-square) ![Git](https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-1f2937?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f2937?style=flat-square&logo=githubactions&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1f2937?style=flat-square&logo=gnubash&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-1f2937?style=flat-square&logo=pytest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-1f2937?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-1f2937?style=flat-square)
-
-## Featured projects
-
-### [QueryForge](https://github.com/abhiishek-sharma/QueryForge)
-
-Turns natural-language questions into SQL using schema context and local Ollama models. Extracts schemas from CSV, Excel, and SQLite, validates queries, rejects unsafe operations, and catches invalid table or column references. Includes a 16-question evaluation suite.
-
-**Stack** · Python, FastAPI, Ollama, SQLCoder, sqlparse, React
-
-### [Aspiron Systems](https://aspironsystems.com/)
-
-Independently built and maintain the production website for an SAP training and consulting business serving approximately 3,200 monthly visitors. Built the CMS-driven course catalog, enquiry forms, and Razorpay checkout. Handle deployments, maintenance, and bug fixes.
-
-**Stack** · Next.js, React, Node.js, Payload CMS, MongoDB, Supabase Storage
-
-### [Automation Doctor](https://github.com/abhiishek-sharma/automation-auditor)
-
-A local Python CLI that catches automation jobs that report success but produce the wrong output. It checks files, SQLite records, HTTP responses, and logs with deterministic rules. Ollama can explain the findings.
-
-**Stack** · Python, SQLite, Ollama (optional)
 
 ## Open source
 
