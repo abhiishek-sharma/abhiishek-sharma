@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/snake.yml'
+      - 'scripts/label-contribution-snake.py'
   schedule:
     - cron: '17 4 * * 1'
   workflow_dispatch:
@@ -22,6 +23,7 @@ jobs:
     permissions:
       contents: read
     steps:
+      - uses: actions/checkout@v6
       - name: Generate the blue contribution snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -29,6 +31,25 @@ jobs:
           outputs: dist/contribution-snake.svg?color_snake=#1687ff&color_dots=#344b66,#235384,#286bac,#3e91e0,#83c4ff
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Add dates and counts to the snake
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          gh api graphql -f login="$PROFILE_LOGIN" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks {
+                      contributionDays { date weekday contributionCount }
+                    }
+                  }
+                }
+              }
+            }
+          ' > "$RUNNER_TEMP/contribution-calendar.json"
+          python3 scripts/label-contribution-snake.py "$RUNNER_TEMP/contribution-calendar.json" dist/contribution-snake.svg
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
