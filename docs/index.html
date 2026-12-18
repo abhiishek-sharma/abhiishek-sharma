@@ -24,7 +24,6 @@
     canvas:active { cursor: grabbing; }
     footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-top: 1px solid #253343; padding: 12px 22px 16px; }
     #day { min-height: 1.5em; margin: 0; font-size: .9rem; color: #c4cfdd; }
-    .controls { display: flex; gap: 6px; }
     button { border: 1px solid #35475a; border-radius: 7px; background: #151f2c; color: #e6edf3; padding: 6px 10px; min-width: 44px; min-height: 44px; font: inherit; cursor: pointer; }
     button:hover { background: #223249; }
     :focus-visible { outline: 2px solid #add7ff; outline-offset: -3px; }
@@ -50,11 +49,7 @@
       </canvas>
       <footer>
         <p id="day">Each pillar is one day.</p>
-        <div class="controls">
-          <button type="button" id="left" aria-label="Rotate left">↶</button>
-          <button type="button" id="right" aria-label="Rotate right">↷</button>
-          <button type="button" id="reset">Reset</button>
-        </div>
+        <button type="button" id="reset">Reset</button>
       </footer>
     </section>
     <p id="help">Move your cursor to rotate, drag on touchscreens, or use the arrow keys. Reset returns to the level view and replays the growth. Pillar height uses a square-root scale.</p>
@@ -190,8 +185,6 @@
       view.yaw += event.key === 'ArrowLeft' ? -0.22 : 0.22;
       redraw();
     });
-    document.getElementById('left').addEventListener('click', () => { view.yaw -= 0.22; redraw(); });
-    document.getElementById('right').addEventListener('click', () => { view.yaw += 0.22; redraw(); });
     document.getElementById('reset').addEventListener('click', reset);
     new ResizeObserver(redraw).observe(graph);
     reducedMotion.addEventListener("change", redraw);
